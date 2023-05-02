@@ -1,7 +1,29 @@
 Welcome to the Bigdata-Spring2023-TeamHoWan wiki!
+[TOC]
+
+## Introduction
+
+This application addresses the challenge of insufficient metadata in open datasets by profiling them and identifying their spatial attributes. We employ data profiling strategies to recognize and extract spatial information, including address, geographic coordinates, administrative divisions, postal information, and geometric objects. By converting these attributes into a unified format, we enhance the usability and availability of open data. Furthermore, it holds promising potential for future applications in both merchandising and research fields.
+
+
+
+## Terminologies
+  
+Terminology | Abbreviation | Notes
+-- | -- | --
+Original Dataset | dataset | NA
+Fuzzy Filter | fuzzy | NA
+Column Parser | parser | Parser for each filtered column
+Address | address | State City Street Borough, etc.
+Zipcode | zip | Zip, Postal
+Geometric Object | geo/geometry | Point, Polygon, etc.
+Semantic Processor | SP | ChatGPT information extraction from datasets
+Geocoding Concatenator | GeoConcat | Concat a standardized geo column to the dataset
+Auctus datamart REST API | Auctus | Everything related to auctus
 
 
 ## Application Topology
+  
 ```mermaid
 flowchart TB
 	db[(dataset)]
